@@ -15,7 +15,7 @@ const tareaSchema = new Schema ({
 )
 
 
-// el nombre del modelo va en SINGULAR
+// el nombre del modelo va en SINGULAR. Mongo adiciona la colección tarea's'. agrega la 's'
 const Tarea = mongoose.model('tarea',tareaSchema)
 
 export default Tarea;

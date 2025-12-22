@@ -11,5 +11,7 @@ const router = Router()
 // ruta: test (ES DE PRUEBA, DEBE BORRARSE DESPUES DE PROBAR)
 router.route("/test").get(prueba)
 
+// ruta para dar de ALTA una tarea. POST
+router.route("/").post(crearTarea)
 
 export default router;

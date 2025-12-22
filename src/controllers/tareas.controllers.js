@@ -6,14 +6,14 @@ export const prueba = (req,res)=>{
     res.send('Esto es un ejemplo de respuesta desde el backend')
 }
 
-// const crearTareas =(req,res)=>{
+const crearTarea =(req,res)=>{
 
-// }
+}
 
-// const editarTareas =(req,res)=>{
+// const editarTarea =(req,res)=>{
     
 // }
 
-// const borrarTareas =(req,res)=>{
+// const borrarTarea =(req,res)=>{
     
 // }
