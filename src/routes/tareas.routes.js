@@ -1,5 +1,6 @@
 import { Router } from "express";
 import { prueba } from "../controllers/tareas.controllers.js";
+import { crearTarea } from "../controllers/tareas.controllers.js";
 
 const router = Router()
 
