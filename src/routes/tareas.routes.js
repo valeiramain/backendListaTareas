@@ -8,11 +8,8 @@ const router = Router()
 //Ruta de test, metodo GET
 // router.route('/test').get(prueba)
 
-// ruta: test
-router.route("/test").get((req,res)=>{
-    console.log('consulta de prueba')
-    res.send('Esto es un ejemplo de respuesta desde el backend')
-})
+// ruta: test (ES DE PRUEBA, DEBE BORRARSE DESPUES DE PROBAR)
+router.route("/test").get(prueba)
 
 
 export default router;
