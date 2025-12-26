@@ -1,6 +1,7 @@
 import Tarea from "../models/tarea.js";
 
 
+
 export const prueba = (req,res)=>{
     // lógica a realizar
     console.log('consulta de prueba')
@@ -23,10 +24,26 @@ export const crearTarea = async (req,res)=>{
     }
 }
 
-// const editarTarea =(req,res)=>{
-    
-// }
+export const listarTareas = async (req,res) =>{
+    try{
+        const tareas = await Tarea.find()
+        res.status(200).json(tareas)
+    } catch(error){
+        console.error(error)
+        res.status(500).json({mensaje: 'cocurrió un error al intentar listar las tareas'})
+    }
+}
 
-// const borrarTarea =(req,res)=>{
-    
-// }
+// GER POR ID
+export const obtenerTareaId = async (req,res)=>{
+    try{
+        const tareaBuscada = await Tarea.findById(req.params.id)
+        if (!tareaBuscada){
+            return res.status(404).json({mensaje:"No se encontró la tarea con el ID enviado"})
+        }
+        res.status(200).json(tareaBuscada)
+    }catch(error){
+        console.error(error)
+        res.status(500).json({mensaje:"Ocurrió un error al intentar listar una tarea por ID"})
+    }
+}
