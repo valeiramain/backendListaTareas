@@ -5,7 +5,7 @@ const tareaSchema = new Schema(
         tarea: {
             type: String,
             minLength: 5,
-            maxLength: 100,
+            maxLength: 50,
             required: true,
             unique: true
         },
